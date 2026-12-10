@@ -1,0 +1,97 @@
+MERN Development - Assignment Before Full Stack :
+
+Assignment Objective
+
+This assignment is designed to evaluate your practical understanding of React.js, MongoDB, and Express.js/Node.js independently.
+
+Important: You must complete all three parts separately. Do not integrate React, MongoDB, and Express/Node.js into a single Full Stack application.
+
+Part 1: React.js – Student Management Dashboard
+
+Create a Student Management Dashboard using React.js.
+
+Requirements
+Display a list of at least 8 students.
+Each student should have:
+Student Name
+Roll Number
+Email
+Course
+Marks
+Implement the following functionalities:
+Add a new student.
+Delete a student.
+Search students by name.
+Filter students by course.
+Display the total number of students.
+Display the average marks of all students.
+Use React Hooks (useState and useEffect).
+Use reusable components wherever possible.
+Apply basic Tailwind CSS styling to make the dashboard user-friendly.
+
+NOTE: Store student data in React state. No backend or database is required.
+
+Part 2: MongoDB – Library Database Management
+
+Create a MongoDB database named LibraryDB.
+
+Create a collection named Books.
+
+Requirements
+
+Insert at least 10 book documents with the following fields:
+
+title
+author
+category
+price
+publishedYear
+available (Boolean)
+
+Perform the following MongoDB operations:
+
+Insert multiple books into the collection.
+Display all books.
+Find books belonging to a particular category.
+Find books with a price greater than 500.
+Update the availability of a particular book.
+Increase the price of all books in a particular category by 10%.
+Delete a book using its title.
+Find books published after 2020.
+Sort books by price in descending order.
+Count the total number of books in the collection.
+
+NOTE: Perform operations directly in MongoDB using MongoDB Shell or MongoDB Compass. No React or Express integration is required.
+
+Part 3: Express.js / Node.js – Employee Management API
+
+Create a REST API using Node.js and Express.js for managing employee records.
+
+Important: You do not need to connect MongoDB or any other database. Use an in-memory JavaScript array to store employee records.
+
+Requirements
+
+Each employee should contain:
+
+id
+name
+email
+department
+salary
+
+Implement the following API endpoints:
+
+Method	Endpoint	Functionality
+GET	/employees	Get all employees
+GET	/employees/:id	Get employee by ID
+POST	/employees	Add a new employee
+Additional Requirements
+Use Express Router.
+Implement middleware to log incoming requests.
+Use express.json() middleware.
+Handle invalid employee IDs.
+Return appropriate HTTP status codes.
+Test all endpoints using Thunderclient.
+
+
+Best of luck!
